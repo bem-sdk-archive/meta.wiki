@@ -42,8 +42,8 @@ DepsItem = {
   tech: ?String,
   block: ?String,
   elem: ?String,
-  mod: ?String,
-  val: ?String,
+  modName: ?String,
+  modVal: ?String,
   shouldDeps: ?DepsCollection,
   mustDeps: ?DepsCollection
 }
