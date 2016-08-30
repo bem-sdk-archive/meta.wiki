@@ -51,4 +51,28 @@ DepsItem = {
 
 **NB:** noDeps RIP.
 
-**NB:** *3 Раскрытие масок на ваше усмотрение.
+**NB:** *3 Раскрытие масок предлагается таким:
+```js
+// Узел содержит значение с маской и связи. Формат узла:
+{
+  scope: {block: ?String, elem: ?String},
+  block: ?String,
+  elems: ?Array<{
+    scope: {block: ?String, elem: ?String},
+    elem: ?String,
+    mods: ?Object<String, String[]>,
+    shouldDeps: ?Array,
+    mustDeps: ?Array
+  }>,
+  mods: ?Object<String, String[]>,
+  shouldDeps: ?Array,
+  mustDeps: ?Array
+};
+```
+
+В результат раскрытия маски попападают сущности, которые явно
+указаны в полях корневого объекта и объектов в массиве
+поля elems.
+При наполнении контекстом используем поля объектов scope
+в порядке от узла к корню. При выходе за границы узла используем
+родительский контекст.
