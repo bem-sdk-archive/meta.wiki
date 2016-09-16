@@ -33,6 +33,7 @@ DepsEntity = {
 Имеет смысл только для mustDeps, поскольку в этом случае
 можно описать порядок между двумя сущностями и при включении их из третьей deps-сущности,
 BEM-сущности выстроятся в правильном порядке.
+- https://github.com/bem/bem-components/blob/v4/design/common.blocks/checkbox/_theme/checkbox_theme_islands.deps.js
 
 4. Поля `*Deps`
 
